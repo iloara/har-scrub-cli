@@ -1,0 +1,48 @@
+{
+  "name": "har-scrub-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency local HAR 1.2 sanitizer & failing-request cURL exporter. Redacts cookies, Bearer/Basic tokens, API keys, URL query/hash secrets, JSON body credentials, and inline JWTs before sharing .har files.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/scrubber.mjs",
+  "exports": {
+    ".": "./src/scrubber.mjs"
+  },
+  "bin": {
+    "har-scrub": "./bin/har-scrub.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/scrubber.test.mjs",
+    "selftest": "node ./bin/har-scrub.mjs --selftest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iloara/har-scrub-cli.git"
+  },
+  "homepage": "https://repromint.iloara.com",
+  "bugs": {
+    "url": "https://github.com/iloara/har-scrub-cli/issues"
+  },
+  "author": "iloara (https://iloara.com)",
+  "keywords": [
+    "har",
+    "sanitize",
+    "redact",
+    "scrubber",
+    "security",
+    "devtools",
+    "debugging",
+    "curl",
+    "jwt",
+    "privacy"
+  ]
+}
